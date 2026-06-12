@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitCore | Nutrition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">FitCore</a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="page-hero nutrition-hero">
+      <div class="container">
+        <p class="eyebrow">Nutrition for Fitness Success</p>
+        <h1>Nutrition for Fitness Success</h1>
+        <p class="lede">Proper nutrition is the foundation of progress. Below are core principles and meal examples to support your training.</p>
+      </div>
+    </header>
+
+    <section class="container nutrition-overview">
+      <article>
+        <h2>Core Principles</h2>
+        <p>
+          Protein: supports muscle repair and growth — aim for high-quality sources like lean meats, dairy, and legumes.
+          Carbohydrates: provide energy for training — prioritize complex carbs such as whole grains and starchy vegetables.
+          Healthy fats: essential for hormone health and satiety — choose sources like olive oil, nuts, and avocado.
+          Hydration: water is critical for performance and recovery; drink regularly throughout the day and around workouts.
+        </p>
+      </article>
+    </section>
+
+    <section class="container meal-plans-section">
+      <h2>Sample Meal Plans</h2>
+      <div class="meal-grid">
+        <article class="meal-card">
+          <h3>Breakfast</h3>
+          <p class="examples">Oats, egg whites, berries, almond butter</p>
+          <p class="explain">A balanced breakfast with slow-release carbs and protein to start the day strong.</p>
+        </article>
+
+        <article class="meal-card">
+          <h3>Lunch</h3>
+          <p class="examples">Grilled chicken, quinoa, mixed greens, olive oil</p>
+          <p class="explain">High-protein lunch with complex carbs and healthy fats to sustain energy.</p>
+        </article>
+
+        <article class="meal-card">
+          <h3>Dinner</h3>
+          <p class="examples">Baked salmon, sweet potato, steamed broccoli</p>
+          <p class="explain">A nutrient-dense evening meal focused on recovery and sleep-friendly nutrients.</p>
+        </article>
+
+        <article class="meal-card">
+          <h3>Snacks</h3>
+          <p class="examples">Greek yogurt, nuts, fruit, protein shake</p>
+          <p class="explain">Smart snacks help manage hunger and provide nutrients between meals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container bmi-section">
+      <div class="bmi-panel">
+        <h2>BMI Calculator</h2>
+        <p>Enter your height and weight to calculate your BMI and a simple category to help guide goals.</p>
+        <form class="bmi-form" onsubmit="return false;" aria-label="BMI calculator">
+          <fieldset>
+            <legend>Body Measurements</legend>
+            <label for="heightInput">Height (cm)</label>
+            <input id="heightInput" type="number" name="height" placeholder="e.g. 175" min="100" max="250" required />
+
+            <label for="weightInput">Weight (kg)</label>
+            <input id="weightInput" type="number" name="weight" placeholder="e.g. 70" min="30" max="250" required />
+          </fieldset>
+          <div class="bmi-actions">
+            <button id="calculateBtn" type="button" class="btn btn-primary">Calculate BMI</button>
+            <button id="clearBtn" type="button" class="btn btn-secondary">Clear</button>
+          </div>
+          <div id="bmiResult" class="bmi-result" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 FitCore. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

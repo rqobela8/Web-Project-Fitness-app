@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitCore | Exercises</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">FitCore</a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="page-hero exercises-hero">
+      <div class="container">
+        <p class="eyebrow">Move with purpose</p>
+        <h1>Exercise Library</h1>
+        <p class="lede">Browse exercises by muscle group and filter to find movements that fit your program.</p>
+      </div>
+    </header>
+
+    <section class="container filter-bar">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="chest">Chest</button>
+        <button class="filter-btn" data-filter="back">Back</button>
+        <button class="filter-btn" data-filter="legs">Legs</button>
+        <button class="filter-btn" data-filter="shoulders">Shoulders</button>
+        <button class="filter-btn" data-filter="arms">Arms</button>
+        <button class="filter-btn" data-filter="core">Core</button>
+      </div>
+    </section>
+
+    <section class="container exercise-library">
+      <div class="exercise-grid">
+        <!-- Chest -->
+        <article class="exercise-card" data-group="chest">
+          <h3>Bench Press</h3>
+          <p class="muscle">Chest</p>
+          <p class="desc">Barbell press for maximal chest strength and pressing power.</p>
+          <p class="level">Difficulty: Intermediate</p>
+        </article>
+
+        <article class="exercise-card" data-group="chest">
+          <h3>Incline Dumbbell Press</h3>
+          <p class="muscle">Chest</p>
+          <p class="desc">Targets upper chest and front deltoids for more balanced development.</p>
+          <p class="level">Difficulty: Intermediate</p>
+        </article>
+
+        <article class="exercise-card" data-group="chest">
+          <h3>Push-Ups</h3>
+          <p class="muscle">Chest</p>
+          <p class="desc">Bodyweight pressing for endurance and movement patterning.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <!-- Back -->
+        <article class="exercise-card" data-group="back">
+          <h3>Pull-Ups</h3>
+          <p class="muscle">Back</p>
+          <p class="desc">Vertical pulling for lats and upper back strength.</p>
+          <p class="level">Difficulty: Advanced</p>
+        </article>
+
+        <article class="exercise-card" data-group="back">
+          <h3>Barbell Row</h3>
+          <p class="muscle">Back</p>
+          <p class="desc">Horizontal pulling to build thickness and posterior chain strength.</p>
+          <p class="level">Difficulty: Intermediate</p>
+        </article>
+
+        <article class="exercise-card" data-group="back">
+          <h3>Lat Pulldown</h3>
+          <p class="muscle">Back</p>
+          <p class="desc">Machine-based option to develop lat width and control.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <!-- Legs -->
+        <article class="exercise-card" data-group="legs">
+          <h3>Squat</h3>
+          <p class="muscle">Legs</p>
+          <p class="desc">Primary lower-body strength movement for quads and glutes.</p>
+          <p class="level">Difficulty: Intermediate</p>
+        </article>
+
+        <article class="exercise-card" data-group="legs">
+          <h3>Lunge</h3>
+          <p class="muscle">Legs</p>
+          <p class="desc">Unilateral leg exercise that improves balance and single-leg strength.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <article class="exercise-card" data-group="legs">
+          <h3>Deadlift</h3>
+          <p class="muscle">Legs</p>
+          <p class="desc">Posterior chain dominant lift for strength and mass.</p>
+          <p class="level">Difficulty: Advanced</p>
+        </article>
+
+        <!-- Shoulders -->
+        <article class="exercise-card" data-group="shoulders">
+          <h3>Overhead Press</h3>
+          <p class="muscle">Shoulders</p>
+          <p class="desc">Builds pressing strength and shoulder stability.</p>
+          <p class="level">Difficulty: Intermediate</p>
+        </article>
+
+        <article class="exercise-card" data-group="shoulders">
+          <h3>Lateral Raise</h3>
+          <p class="muscle">Shoulders</p>
+          <p class="desc">Isolation movement for medial deltoid development.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <article class="exercise-card" data-group="shoulders">
+          <h3>Face Pull</h3>
+          <p class="muscle">Shoulders</p>
+          <p class="desc">Targets rear delts and upper back for shoulder health.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <!-- Arms -->
+        <article class="exercise-card" data-group="arms">
+          <h3>Barbell Curl</h3>
+          <p class="muscle">Arms</p>
+          <p class="desc">Primary movement for biceps strength and size.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <article class="exercise-card" data-group="arms">
+          <h3>Triceps Extension</h3>
+          <p class="muscle">Arms</p>
+          <p class="desc">Isolation exercise for triceps development.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <article class="exercise-card" data-group="arms">
+          <h3>Hammer Curl</h3>
+          <p class="muscle">Arms</p>
+          <p class="desc">Targets biceps brachii and brachialis for fuller arms.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <!-- Core -->
+        <article class="exercise-card" data-group="core">
+          <h3>Plank</h3>
+          <p class="muscle">Core</p>
+          <p class="desc">Isometric hold to build core stability and endurance.</p>
+          <p class="level">Difficulty: Beginner</p>
+        </article>
+
+        <article class="exercise-card" data-group="core">
+          <h3>Russian Twist</h3>
+          <p class="muscle">Core</p>
+          <p class="desc">Rotational movement to develop oblique strength.</p>
+          <p class="level">Difficulty: Intermediate</p>
+        </article>
+
+        <article class="exercise-card" data-group="core">
+          <h3>Hanging Leg Raise</h3>
+          <p class="muscle">Core</p>
+          <p class="desc">Dynamic movement to strengthen lower abs and hip flexors.</p>
+          <p class="level">Difficulty: Advanced</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 FitCore. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,974 @@
+/* Shared fitcore styling */
+:root {
+  color-scheme: dark;
+  --bg: #090b10;
+  --surface: #0f131c;
+  --surface-soft: rgba(22, 28, 42, 0.95);
+  --text: #f5f7fb;
+  --muted: #9aa5b4;
+  --accent: #4ade80;
+  --accent-dark: #2f7d4f;
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: rgb(9, 11, 16);
+  background: radial-gradient(circle at top, rgba(74, 222, 128, 0.18), transparent 35%),
+    linear-gradient(180deg, #090b10 0%, #06080f 100%);
+  color: var(--text);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 20;
+  width: 100%;
+  backdrop-filter: blur(18px);
+  background: rgba(9, 11, 16, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 72px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.4rem;
+  align-items: center;
+}
+
+.site-nav a {
+  color: var(--muted);
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--text);
+  transform: translateY(-1px);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  position: relative;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  margin: 0.28rem 0;
+  border-radius: 999px;
+  background: var(--text);
+}
+
+.hero,
+.page-hero {
+  padding: 10rem 0 4rem;
+}
+
+.hero-grid,
+.program-grid,
+.exercise-grid,
+.nutrition-content,
+.contact-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero-grid {
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 30rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 4vw, 4.25rem);
+}
+
+.hero-copy p,
+.page-hero p,
+.feature-card p,
+.program-card p,
+.exercise-card p,
+.nutrition-tips p,
+.meal-card p,
+.bmi-panel p,
+.contact-form-card p,
+.info-card p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.94rem 1.7rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), #2ecc71);
+  color: #08120d;
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.hero-card {
+  position: relative;
+}
+
+.hero-card-inner {
+  padding: 2rem;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow);
+}
+
+.hero-card-inner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: -1px;
+  border-radius: 30px;
+  background: radial-gradient(circle at top right, rgba(74, 222, 128, 0.16), transparent 40%);
+  pointer-events: none;
+}
+
+.hero-card h2 {
+  margin-bottom: 0.75rem;
+}
+
+.workout-days {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 1.5rem 0;
+}
+
+.day-btn {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: transparent;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.85rem 1.2rem;
+  cursor: pointer;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.day-btn:hover,
+.day-btn.active {
+  transform: translateY(-2px);
+  background: rgba(74, 222, 128, 0.18);
+  border-color: rgba(74, 222, 128, 0.45);
+}
+
+.day-message {
+  margin: 0;
+  color: var(--text);
+}
+
+.intro {
+  padding: 3rem 0 2rem;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding-bottom: 4rem;
+}
+
+.feature-card,
+.program-card,
+.exercise-card,
+.meal-card,
+.info-card,
+.bmi-panel,
+.contact-form-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  box-shadow: rgba(0, 0, 0, 0.18) 0 16px 30px;
+  padding: 2rem;
+}
+
+.feature-card {
+  position: relative;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(74, 222, 128, 0.45);
+}
+
+.feature-card .icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.program-grid,
+.exercise-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  padding: 4rem 0 4.5rem;
+}
+
+/* Card styles for programs */
+.program-card .card {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.program-card .card-media {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #ff6b6b, rgba(255,107,107,0.06));
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.program-card .card-media.weight-loss {
+  background: linear-gradient(160deg, #ff6b6b, rgba(255,107,107,0.06));
+}
+
+.program-card .card-media.muscle-gain {
+  background: linear-gradient(160deg, #ff6b6b, rgba(255,107,107,0.06));
+}
+
+.program-card .card-media.cardio {
+  background: linear-gradient(160deg, #ff6b6b, rgba(255,107,107,0.06));
+}
+
+.program-card .card-body h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+
+.card-features {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0;
+  margin: 0.6rem 0 1rem 0;
+  list-style: none;
+}
+
+.card-features li {
+  background: rgba(255,255,255,0.03);
+  padding: 0.45rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.program-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Programs page specific styles */
+.programs-hero {
+  padding: 8rem 0 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.programs-list .intro {
+  color: var(--muted);
+  margin: 1.25rem 0 2rem 0;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+  margin-bottom: 4rem;
+}
+
+.programs-grid .program-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 16px;
+  padding: 1.6rem;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.programs-grid .program-card:hover {
+  transform: scale(1.03) translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.65);
+}
+
+.programs-grid .program-card h2 {
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.programs-grid .program-card .desc {
+  color: var(--muted);
+  margin: 0.25rem 0 0.6rem 0;
+}
+
+.programs-grid .program-card .meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.programs-grid .program-card .meta .difficulty {
+  color: #a7f3d0; /* light green */
+}
+
+.programs-grid .program-card .meta .duration {
+  color: #cbd5e1; /* muted */
+}
+
+.programs-grid .program-card .btn {
+  margin-top: auto;
+  align-self: start;
+}
+
+/* nth-of-type accents for variety */
+.programs-grid .program-card:nth-of-type(3) {
+  background: linear-gradient(180deg, #072017, rgba(7,32,23,0.02));
+}
+
+@media (max-width: 900px) {
+  .programs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .programs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Programs page full styles  */
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+  margin: 2.4rem 0 4rem;
+}
+
+.program-card {
+  background: linear-gradient(180deg, rgba(10,14,18,0.6), rgba(8,10,12,0.3));
+  border-radius: 14px;
+  padding: 1.4rem;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.program-card:hover {
+  transform: scale(1.03) translateY(-6px);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.75);
+}
+
+.program-card h2 { font-size: 1.15rem; margin: 0; color: var(--text); }
+.program-card .desc { color: var(--muted); margin: 0.35rem 0; }
+.program-card .meta { display:flex; gap:1rem; font-size:0.92rem; color: #cbd5e1; }
+.program-card .meta .difficulty { color: #a7f3d0; }
+
+.program-card .btn { margin-top: auto; align-self: start; }
+
+/* Decorative nth-of-type accents */
+.program-card:nth-of-type(1)::before,
+.program-card:nth-of-type(4)::before {
+  content: '';
+  position: absolute;
+}
+
+.program-card:nth-of-type(2) { }
+.program-card:nth-of-type(5) { }
+
+@media (max-width: 900px) { .programs-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .programs-grid { grid-template-columns: 1fr; } }
+
+.program-card h2,
+.exercise-card h2,
+.meal-card h3,
+.info-card h3,
+.bmi-panel h2,
+.contact-form-card h2 {
+  margin-bottom: 1rem;
+}
+
+.exercises-hero,
+.nutrition-hero,
+.contact-hero,
+.programs-hero {
+  padding-top: 8rem;
+}
+
+/* Styles for exercise cards */
+.exercise-card .ex-card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.ex-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+  background: rgb(15,19,28);
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+}
+
+.ex-body h3 {
+  margin: 0 0 0.4rem 0;
+}
+
+.ex-list {
+  margin: 0.6rem 0 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.ex-list li {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.exercise-card:nth-of-type(odd) .ex-icon {
+  background: rgba(74,222,128,0.06);
+}
+
+.exercise-card:nth-of-type(even) .ex-icon {
+  background: rgba(46,204,113,0.04);
+}
+
+/* Exercise library styles */
+.filter-bar { padding: 2rem 0 0; }
+.filters { display:flex; gap:0.6rem; flex-wrap:wrap; }
+.filter-btn {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.18s ease, color 0.18s ease;
+}
+.filter-btn.active,
+.filter-btn:hover { background: rgba(74,222,128,0.12); color: var(--text); transform: translateY(-2px); }
+
+.exercise-library { padding: 2.6rem 0 4rem; }
+.exercise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.exercise-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: none;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, opacity 0.22s ease;
+}
+
+.exercise-card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 20px 50px rgba(0,0,0,0.7); border: 1px solid rgba(74,222,128,0.45); }
+
+.exercise-card.active { border: 1px solid rgba(74,222,128,0.45); }
+
+.exercise-card h3 { margin: 0 0 0.25rem 0; }
+.exercise-card .muscle { font-size: 0.85rem; color: var(--accent); margin-bottom:0.4rem; }
+.exercise-card .desc { color: var(--muted); margin-bottom: 0.6rem; }
+.exercise-card .level { font-size:0.9rem; color: #cbd5e1; }
+
+.exercise-card::after {
+  content: '';
+  position: absolute;
+}
+
+.exercise-card.hidden { display:none !important; }
+
+@media (max-width: 900px) { .exercise-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .exercise-grid { grid-template-columns: 1fr; } .filters { gap:0.4rem; } }
+
+.page-hero {
+  background: linear-gradient(135deg, rgba(14, 20, 32, 0.95), rgba(7, 10, 17, 0.95)),
+    url('') no-repeat center/cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.page-hero .container {
+  padding: 2rem 0 4rem;
+}
+
+.nutrition-content {
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  padding: 4rem 0;
+}
+
+/* Nutrition page styles */
+.nutrition-hero {
+  padding: 8rem 0 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.nutrition-overview {
+  padding: 2.4rem 0;
+}
+
+.meal-plans-section {
+  padding: 2rem 0 3rem;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.meal-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+  border-radius: 14px;
+  padding: 1.2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.04);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.meal-card::before {
+  content: '';
+  position: absolute;
+  top: -30%;
+  right: -20%;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle at center, rgba(74,222,128,0.12), transparent 40%);
+  transform: rotate(20deg);
+  pointer-events: none;
+}
+
+.meal-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+}
+
+.meal-card h3 {
+  margin: 0 0 0.35rem 0;
+}
+
+.meal-card .examples {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.meal-card .explain {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.95rem;
+}
+
+.bmi-panel {
+  margin: 2rem 0 4rem;
+}
+
+.bmi-form fieldset {
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.bmi-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.bmi-result {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  min-height: 48px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.bmi-result.good {
+  background: linear-gradient(90deg, rgba(74,222,128,0.12), rgba(46,204,113,0.06));
+}
+
+.bmi-result.warn {
+  background: linear-gradient(90deg, rgba(255,205,86,0.08), rgba(255,159,28,0.04));
+}
+
+.bmi-result.bad {
+  background: linear-gradient(90deg, rgba(255,107,107,0.08), rgba(255,71,71,0.04));
+}
+
+@media (max-width: 1000px) {
+  .meal-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .meal-grid { grid-template-columns: 1fr; }
+}
+
+.nutrition-tips ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.nutrition-tips li {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+}
+
+.meal-plans {
+  display: grid;
+  gap: 1rem;
+}
+
+.bmi-section {
+  padding: 0 0 4rem;
+}
+
+.bmi-panel {
+  max-width: 42rem;
+}
+
+.bmi-form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.bmi-form label {
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.bmi-form input {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+}
+
+.bmi-form input:focus {
+  outline: 2px solid rgba(74, 222, 128, 0.45);
+  outline-offset: 2px;
+}
+
+.bmi-result {
+  min-height: 3rem;
+  padding: 1rem 1.2rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+.contact-layout {
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  padding: 4rem 0 6rem;
+}
+
+.contact-form-card,
+.contact-info .info-card {
+  padding: 2rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form fieldset {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 1.5rem;
+}
+
+.contact-form legend {
+  padding: 0 0.5rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+}
+
+.contact-info {
+  display: grid;
+  gap: 1rem;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.info-card li {
+  color: var(--muted);
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(9, 11, 16, 0.95);
+  padding: 1.8rem 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-nav a {
+  color: var(--muted);
+}
+
+.footer-nav a:hover {
+  color: var(--text);
+}
+
+::selection {
+  color: #08120d;
+  background: rgba(74, 222, 128, 0.5);
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .nutrition-content,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .page-hero {
+    padding-top: 7rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .header-inner {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .site-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(9, 11, 16, 0.96);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .site-nav.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero,
+  .page-hero,
+  .intro,
+  .features,
+  .program-grid,
+  .exercise-grid,
+  .bmi-section,
+  .contact-layout {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .feature-card,
+  .program-card,
+  .exercise-card,
+  .meal-card,
+  .info-card,
+  .bmi-panel,
+  .contact-form-card {
+    padding: 1.6rem;
+  }
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translateY(-8px) scale(1.02);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+  }
+}
+
+.feature-card {
+  animation: floatUp 6s ease-in-out infinite;
+}
+
+.program-card:nth-of-type(2) {
+}
+
+.feature-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 24px;
+  background: radial-gradient(circle at top left, rgba(74, 222, 128, 0.12), transparent 55%);
+}
